@@ -38,3 +38,8 @@ Merge npm PRs one at a time. Most of them change `package-lock.json` and `dist/i
 After you push to a Renovate PR, Renovate stops updating it. To bring the PR up to date with `main`, tick its rebase box on the Dependency Dashboard issue. Renovate then rebuilds the branch from `main` and drops your `dist/` commit, so repeat steps 1 to 5.
 
 Renovate PRs for GitHub Actions do not touch `dist/`, so they need only a review.
+
+## Releases
+
+1. In the release PR, add an entry to `CHANGELOG.md` and bump the version: `npm version <x.y.z> --no-git-tag-version`.
+2. After the PR merges, tag the merge commit and push the tag: `git tag v<x.y.z> <merge-sha> && git push origin v<x.y.z>`.
