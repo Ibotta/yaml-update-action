@@ -1,6 +1,6 @@
 # Contributing
 
-This repo is a fork of [fjogeleit/yaml-update-action](https://github.com/fjogeleit/yaml-update-action). We maintain it here and do not expect to sync with upstream.
+This repo is a fork of [fjogeleit/yaml-update-action](https://github.com/fjogeleit/yaml-update-action).
 
 ## How the action runs
 
