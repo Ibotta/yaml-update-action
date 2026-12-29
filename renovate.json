@@ -1,13 +1,30 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Inline copy of the npm and GitHub Actions rules from Ibotta/renovate-config. This repo is public, so Renovate cannot read that internal preset repo.",
-  "extends": ["helpers:pinGitHubActionDigestsToSemver"],
+  "description": "Renovate settings for this repo. Only npm and GitHub Actions updates are on.",
+  "extends": [
+    "config:recommended",
+    ":configMigration",
+    ":ignoreModulesAndTests",
+    ":combinePatchMinorReleases",
+    ":label(renovate)",
+    ":rebaseStalePrs",
+    ":renovatePrefix",
+    "schedule:weekends",
+    "helpers:pinGitHubActionDigestsToSemver"
+  ],
+  "timezone": "America/Denver",
+  "commitMessagePrefix": "(renovate)",
   "forkProcessing": "enabled",
   "minimumReleaseAge": "3 days",
   "internalChecksFilter": "strict",
   "packageRules": [
     {
-      "description": "Turn npm and GitHub Actions updates back on. The org config turns every package off.",
+      "description": "Turn every package off. The next rule turns npm and GitHub Actions back on.",
+      "matchPackageNames": ["*"],
+      "enabled": false
+    },
+    {
+      "description": "Turn npm and GitHub Actions updates back on.",
       "matchManagers": ["npm", "github-actions"],
       "enabled": true
     },
