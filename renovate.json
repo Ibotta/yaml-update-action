@@ -10,7 +10,8 @@
     ":rebaseStalePrs",
     ":renovatePrefix",
     "schedule:weekends",
-    "helpers:pinGitHubActionDigestsToSemver"
+    "helpers:pinGitHubActionDigestsToSemver",
+    ":maintainLockFilesWeekly"
   ],
   "timezone": "America/Denver",
   "commitMessagePrefix": "(renovate)",
