@@ -48,7 +48,7 @@
     "@types/node": "^20.11.10",
     "@typescript-eslint/eslint-plugin": "^6.19.1",
     "@typescript-eslint/parser": "^6.19.1",
-    "@vercel/ncc": "^0.38.1",
+    "@vercel/ncc": "^0.45.0",
     "eslint": "^8.56.0",
     "eslint-plugin-github": "^4.10.1",
     "eslint-plugin-jest": "^27.6.3",
@@ -91,6 +91,6 @@
     ]
   },
   "overrides": {
-    "underscore": "1.13.8"
+    "underscore": "1.13.9"
   }
 }
